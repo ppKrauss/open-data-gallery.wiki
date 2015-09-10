@@ -10,5 +10,8 @@ The user must understand that the git repository is not an application, neither 
 ## Export
 ...
 
+## links
+* https://developers.google.com/admin-sdk/directory/v1/reference/users/photos/get  (Google Photos API)
+
 
 

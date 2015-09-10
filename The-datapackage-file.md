@@ -1,2 +1,2 @@
 
-`datapackage.json` file is optional, and ...
+`datapackage.json` file (at repo's root or gallery's root) is optional, because the *open-data-gallery* conventions offers a default interpretation. Can be named also `gallery.json` or with the same gallery's imgfolder name. When used is preferred than the default data interpretation.

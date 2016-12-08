@@ -8,4 +8,5 @@ There are many tools to extract this information from images, like [perl exiftoo
 * http://www.sno.phy.queensu.ca/~phil/exiftool/TagNames/EXIF.html
 * https://en.wikipedia.org/wiki/Exchangeable_image_file_format
 * https://productforums.google.com/forum/#!topic/picasa/FLMMYKioDrU
+* http://php.net/manual/en/function.exif-read-data.php
 
